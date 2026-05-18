@@ -20,3 +20,6 @@ It fetches real-time weather data using the **OpenWeatherMap API** and displays 
 
 - Real-time API data fetching
 - Search functionality with button click and 'Enter' key press
+
+## Project Preview
+<img width="1920" height="1080" alt="Screenshot (570)" src="https://github.com/user-attachments/assets/b14040bc-6e40-4f2b-81b9-463cf174229d" />
